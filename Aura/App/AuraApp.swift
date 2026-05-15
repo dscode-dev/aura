@@ -6,7 +6,7 @@ struct AuraApp: App {
 
     var body: some Scene {
         WindowGroup {
-            AuraMainView()
+            AuraRootView()
                 .environmentObject(runtime)
                 .task {
                     await runtime.start()

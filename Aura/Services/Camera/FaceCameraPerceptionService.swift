@@ -92,6 +92,7 @@ extension FaceCameraPerceptionService: AVCaptureVideoDataOutputSampleBufferDeleg
         from connection: AVCaptureConnection
     ) {
         guard let pixelBuffer = CMSampleBufferGetImageBuffer(sampleBuffer) else { return }
+        let frameTimestamp = Date()
 
         let request = VNDetectFaceLandmarksRequest { [weak self] request, _ in
             guard let self else { return }
@@ -114,7 +115,8 @@ extension FaceCameraPerceptionService: AVCaptureVideoDataOutputSampleBufferDeleg
                     attentionDirected: attentionDirected,
                     confidence: confidence,
                     yaw: yaw,
-                    roll: roll
+                    roll: roll,
+                    timestamp: frameTimestamp
                 )
             )
         }

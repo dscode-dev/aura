@@ -5,6 +5,7 @@ struct SpeechRecognitionUpdate: Equatable {
     var isFinal: Bool
 }
 
+@MainActor
 protocol SpeechListeningService {
     var onTranscript: ((SpeechRecognitionUpdate) -> Void)? { get set }
     var onLevel: ((Double) -> Void)? { get set }

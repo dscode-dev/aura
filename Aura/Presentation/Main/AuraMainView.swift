@@ -7,57 +7,61 @@ struct AuraMainView: View {
         ZStack {
             AuraBackdrop()
 
-            VStack(spacing: 34) {
-                topBar
-
-                Spacer(minLength: 16)
+            VStack(spacing: 22) {
+                header
 
                 AuraPresenceCore(
                     mode: runtime.mode,
                     attention: runtime.attention,
                     audioLevel: runtime.audioLevel
                 )
+                .padding(.top, 8)
 
-                VStack(spacing: 14) {
-                    Text(runtime.mode.systemLine)
-                        .font(.system(size: 18, weight: .medium, design: .rounded))
+                VStack(spacing: 10) {
+                    Text(runtime.interactionState.displayName)
+                        .font(.system(size: 22, weight: .semibold, design: .rounded))
                         .foregroundStyle(.white.opacity(0.92))
 
                     Text(statusDetail)
-                        .font(.system(size: 13, weight: .regular, design: .rounded))
-                        .foregroundStyle(.white.opacity(0.54))
+                        .font(.system(size: 14, weight: .regular, design: .rounded))
+                        .foregroundStyle(.white.opacity(0.50))
                         .multilineTextAlignment(.center)
-                        .frame(maxWidth: 520)
-                        .lineLimit(3)
+                        .frame(maxWidth: 560)
+                        .lineLimit(2)
                 }
+
+                AudioActivityStrip(level: runtime.audioLevel, isActive: runtime.interactionState == .capturingRequest)
 
                 responsePanel
 
-                Spacer(minLength: 24)
+                recentConversation
+
+                Spacer(minLength: 12)
             }
-            .padding(.horizontal, 48)
-            .padding(.vertical, 34)
+            .padding(.horizontal, 56)
+            .padding(.top, 26)
+            .padding(.bottom, 16)
         }
         .preferredColorScheme(.dark)
     }
 
-    private var topBar: some View {
+    private var header: some View {
         HStack {
             VStack(alignment: .leading, spacing: 4) {
                 Text("Aura")
-                    .font(.system(size: 25, weight: .semibold, design: .rounded))
+                    .font(.system(size: 22, weight: .semibold, design: .rounded))
                     .foregroundStyle(.white)
 
-                Text("local perceptual runtime")
-                    .font(.system(size: 12, weight: .medium, design: .rounded))
-                    .foregroundStyle(.white.opacity(0.48))
+                Text("presença local, voz e percepção")
+                    .font(.system(size: 12, weight: .regular, design: .rounded))
+                    .foregroundStyle(.white.opacity(0.42))
             }
 
             Spacer()
 
             HStack(spacing: 10) {
-                PerceptionPill(label: runtime.attention.faceDetected ? "Face" : "No face", isActive: runtime.attention.faceDetected)
-                PerceptionPill(label: runtime.attention.attentionDirected ? "Attention" : "Ambient", isActive: runtime.attention.attentionDirected)
+                PerceptionPill(label: runtime.attention.faceDetected ? "Face" : "Sem face", isActive: runtime.attention.faceDetected)
+                PerceptionPill(label: runtime.attention.attentionDirected ? "Atencao" : "Ambiente", isActive: runtime.attention.attentionDirected)
             }
         }
     }
@@ -66,28 +70,65 @@ struct AuraMainView: View {
     private var responsePanel: some View {
         VStack(spacing: 12) {
             if let errorMessage = runtime.errorMessage {
-                AuraResultPanel(title: "Permission needed", bodyText: errorMessage, source: nil)
+                AuraResultPanel(title: "Permissao necessaria", bodyText: errorMessage, source: nil, category: nil)
             } else if let response = runtime.response {
-                AuraResultPanel(title: "Result", bodyText: response.visibleText, source: response.sourceURL)
-            } else if !runtime.transcript.isEmpty && runtime.mode == .listening {
-                AuraResultPanel(title: "Heard", bodyText: runtime.transcript, source: nil)
+                AuraResultPanel(title: response.category.title, bodyText: response.visibleText, source: response.sourceURL, category: response.category)
+            } else if !runtime.transcript.isEmpty && runtime.interactionState == .capturingRequest {
+                AuraResultPanel(title: "Transcricao", bodyText: runtime.transcript, source: nil, category: nil)
             }
         }
-        .frame(minHeight: 144)
+        .frame(minHeight: 126)
+    }
+
+    @ViewBuilder
+    private var recentConversation: some View {
+        if !runtime.conversationHistory.isEmpty {
+            VStack(spacing: 8) {
+                ForEach(runtime.conversationHistory.prefix(2)) { turn in
+                    ConversationTurnView(turn: turn)
+                }
+            }
+            .frame(maxWidth: 720)
+            .transition(.opacity.combined(with: .move(edge: .bottom)))
+        }
     }
 
     private var statusDetail: String {
         switch runtime.mode {
         case .dormant:
-            "Camera perception and passive audio are active. Commands stay inactive until attention and the wake phrase align."
+            "Escuta passiva ativa. Diga Aura para iniciar."
         case .perceiving:
-            "Say Aura with a search request."
+            "Presença recente disponível para validar a próxima chamada."
         case .listening:
-            runtime.transcript.isEmpty ? "Listening for the full request." : runtime.transcript
+            runtime.transcript.isEmpty ? "Sessão bloqueada. Pode falar naturalmente." : runtime.transcript
         case .thinking:
-            "Searching and compressing the result."
+            "Buscando, filtrando e resumindo em portugues."
         case .responding:
-            "Speaking the answer."
+            "Respondendo por voz e na interface."
         }
+    }
+}
+
+private struct AudioActivityStrip: View {
+    var level: Double
+    var isActive: Bool
+
+    var body: some View {
+        HStack(spacing: 5) {
+            ForEach(0..<18) { index in
+                Capsule()
+                    .fill(Color.white.opacity(isActive ? 0.52 : 0.18))
+                    .frame(width: 3, height: height(for: index))
+                    .animation(.easeOut(duration: 0.16), value: level)
+            }
+        }
+        .frame(height: 30)
+        .opacity(isActive || level > 0.05 ? 1 : 0.55)
+    }
+
+    private func height(for index: Int) -> CGFloat {
+        let phase = abs(Double(index - 9)) / 9
+        let base = 5 + (1 - phase) * 10
+        return base + level * 24 * (0.45 + (1 - phase) * 0.55)
     }
 }

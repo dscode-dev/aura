@@ -1,11 +1,11 @@
 import Foundation
 
 enum AuraMode: String, CaseIterable, Identifiable {
-    case dormant = "Dormant"
-    case perceiving = "Perceiving"
-    case listening = "Listening"
-    case thinking = "Thinking"
-    case responding = "Responding"
+    case dormant = "Dormente"
+    case perceiving = "Percebendo"
+    case listening = "Ouvindo"
+    case thinking = "Pensando"
+    case responding = "Respondendo"
 
     var id: String { rawValue }
 
@@ -14,15 +14,15 @@ enum AuraMode: String, CaseIterable, Identifiable {
     var systemLine: String {
         switch self {
         case .dormant:
-            "Waiting for presence"
+            "Presenca em modo ambiente"
         case .perceiving:
-            "Presence perceived"
+            "Presenca percebida"
         case .listening:
-            "Aura is listening"
+            "Aura esta ouvindo"
         case .thinking:
-            "Interpreting intent"
+            "Interpretando intencao"
         case .responding:
-            "Response ready"
+            "Resposta em andamento"
         }
     }
 }

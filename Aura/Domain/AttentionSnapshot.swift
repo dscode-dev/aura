@@ -6,6 +6,7 @@ struct AttentionSnapshot: Equatable {
     var confidence: Double
     var yaw: Double?
     var roll: Double?
+    var timestamp: Date = Date()
 
     static let idle = AttentionSnapshot(
         faceDetected: false,
