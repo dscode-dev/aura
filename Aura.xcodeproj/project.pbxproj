@@ -1,0 +1,503 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00100000000000000000001 /* AuraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000001 /* AuraApp.swift */; };
+		A00100000000000000000002 /* AuraMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000002 /* AuraMode.swift */; };
+		A00100000000000000000003 /* AttentionSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000003 /* AttentionSnapshot.swift */; };
+		A00100000000000000000004 /* SearchModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000004 /* SearchModels.swift */; };
+		A00100000000000000000005 /* PerceptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000005 /* PerceptionService.swift */; };
+		A00100000000000000000006 /* FaceCameraPerceptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000006 /* FaceCameraPerceptionService.swift */; };
+		A00100000000000000000007 /* SpeechListeningService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000007 /* SpeechListeningService.swift */; };
+		A00100000000000000000008 /* AppleSpeechListeningService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000008 /* AppleSpeechListeningService.swift */; };
+		A00100000000000000000009 /* IntentInterpreter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000009 /* IntentInterpreter.swift */; };
+		A0010000000000000000000A /* SearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000A /* SearchService.swift */; };
+		A0010000000000000000000B /* VoiceResponseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000B /* VoiceResponseService.swift */; };
+		A0010000000000000000000C /* AuraRuntimeError.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000C /* AuraRuntimeError.swift */; };
+		A0010000000000000000000D /* AuraRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000D /* AuraRuntime.swift */; };
+		A0010000000000000000000E /* AuraMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000E /* AuraMainView.swift */; };
+		A0010000000000000000000F /* AuraBackdrop.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000F /* AuraBackdrop.swift */; };
+		A00100000000000000000010 /* AuraPresenceCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000010 /* AuraPresenceCore.swift */; };
+		A00100000000000000000011 /* PerceptionPill.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000011 /* PerceptionPill.swift */; };
+		A00100000000000000000012 /* AuraResultPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000012 /* AuraResultPanel.swift */; };
+		A00100000000000000000013 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000013 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00200000000000000000001 /* AuraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraApp.swift; sourceTree = "<group>"; };
+		A00200000000000000000002 /* AuraMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraMode.swift; sourceTree = "<group>"; };
+		A00200000000000000000003 /* AttentionSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttentionSnapshot.swift; sourceTree = "<group>"; };
+		A00200000000000000000004 /* SearchModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchModels.swift; sourceTree = "<group>"; };
+		A00200000000000000000005 /* PerceptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerceptionService.swift; sourceTree = "<group>"; };
+		A00200000000000000000006 /* FaceCameraPerceptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceCameraPerceptionService.swift; sourceTree = "<group>"; };
+		A00200000000000000000007 /* SpeechListeningService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechListeningService.swift; sourceTree = "<group>"; };
+		A00200000000000000000008 /* AppleSpeechListeningService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleSpeechListeningService.swift; sourceTree = "<group>"; };
+		A00200000000000000000009 /* IntentInterpreter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentInterpreter.swift; sourceTree = "<group>"; };
+		A0020000000000000000000A /* SearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchService.swift; sourceTree = "<group>"; };
+		A0020000000000000000000B /* VoiceResponseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceResponseService.swift; sourceTree = "<group>"; };
+		A0020000000000000000000C /* AuraRuntimeError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraRuntimeError.swift; sourceTree = "<group>"; };
+		A0020000000000000000000D /* AuraRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraRuntime.swift; sourceTree = "<group>"; };
+		A0020000000000000000000E /* AuraMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraMainView.swift; sourceTree = "<group>"; };
+		A0020000000000000000000F /* AuraBackdrop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraBackdrop.swift; sourceTree = "<group>"; };
+		A00200000000000000000010 /* AuraPresenceCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraPresenceCore.swift; sourceTree = "<group>"; };
+		A00200000000000000000011 /* PerceptionPill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerceptionPill.swift; sourceTree = "<group>"; };
+		A00200000000000000000012 /* AuraResultPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraResultPanel.swift; sourceTree = "<group>"; };
+		A00200000000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A00200000000000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A00200000000000000000015 /* Aura.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Aura.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00300000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00400000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00400000000000000000002 /* Aura */,
+				A0040000000000000000000E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00400000000000000000002 /* Aura */ = {
+			isa = PBXGroup;
+			children = (
+				A00400000000000000000003 /* App */,
+				A00400000000000000000004 /* Domain */,
+				A00400000000000000000005 /* Services */,
+				A0040000000000000000000A /* Infrastructure */,
+				A0040000000000000000000B /* Presentation */,
+				A0040000000000000000000C /* Resources */,
+				A0040000000000000000000D /* Support */,
+			);
+			path = Aura;
+			sourceTree = "<group>";
+		};
+		A00400000000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000001 /* AuraApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A00400000000000000000004 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000003 /* AttentionSnapshot.swift */,
+				A00200000000000000000002 /* AuraMode.swift */,
+				A00200000000000000000004 /* SearchModels.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		A00400000000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A00400000000000000000006 /* Audio */,
+				A00400000000000000000007 /* Camera */,
+				A00400000000000000000008 /* Search */,
+				A00400000000000000000009 /* Speech */,
+				A0040000000000000000000F /* Voice */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A00400000000000000000006 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000008 /* AppleSpeechListeningService.swift */,
+				A00200000000000000000007 /* SpeechListeningService.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		A00400000000000000000007 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000006 /* FaceCameraPerceptionService.swift */,
+				A00200000000000000000005 /* PerceptionService.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		A00400000000000000000008 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				A0020000000000000000000A /* SearchService.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		A00400000000000000000009 /* Speech */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000009 /* IntentInterpreter.swift */,
+			);
+			path = Speech;
+			sourceTree = "<group>";
+		};
+		A0040000000000000000000F /* Voice */ = {
+			isa = PBXGroup;
+			children = (
+				A0020000000000000000000B /* VoiceResponseService.swift */,
+			);
+			path = Voice;
+			sourceTree = "<group>";
+		};
+		A0040000000000000000000A /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				A0020000000000000000000D /* AuraRuntime.swift */,
+				A0020000000000000000000C /* AuraRuntimeError.swift */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+		A0040000000000000000000B /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				A00400000000000000000010 /* Components */,
+				A00400000000000000000011 /* Main */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		A00400000000000000000010 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A0020000000000000000000F /* AuraBackdrop.swift */,
+				A00200000000000000000010 /* AuraPresenceCore.swift */,
+				A00200000000000000000012 /* AuraResultPanel.swift */,
+				A00200000000000000000011 /* PerceptionPill.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A00400000000000000000011 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				A0020000000000000000000E /* AuraMainView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		A0040000000000000000000C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000013 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A0040000000000000000000D /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000014 /* Info.plist */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		A0040000000000000000000E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000015 /* Aura.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00500000000000000000001 /* Aura */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00900000000000000000002 /* Build configuration list for PBXNativeTarget "Aura" */;
+			buildPhases = (
+				A00600000000000000000001 /* Sources */,
+				A00300000000000000000001 /* Frameworks */,
+				A00700000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Aura;
+			productName = Aura;
+			productReference = A00200000000000000000015 /* Aura.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00800000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					A00500000000000000000001 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = A00900000000000000000001 /* Build configuration list for PBXProject "Aura" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00400000000000000000001;
+			productRefGroup = A0040000000000000000000E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00500000000000000000001 /* Aura */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00700000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100000000000000000013 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00600000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100000000000000000001 /* AuraApp.swift in Sources */,
+				A00100000000000000000003 /* AttentionSnapshot.swift in Sources */,
+				A00100000000000000000002 /* AuraMode.swift in Sources */,
+				A00100000000000000000004 /* SearchModels.swift in Sources */,
+				A00100000000000000000008 /* AppleSpeechListeningService.swift in Sources */,
+				A00100000000000000000007 /* SpeechListeningService.swift in Sources */,
+				A00100000000000000000006 /* FaceCameraPerceptionService.swift in Sources */,
+				A00100000000000000000005 /* PerceptionService.swift in Sources */,
+				A0010000000000000000000A /* SearchService.swift in Sources */,
+				A00100000000000000000009 /* IntentInterpreter.swift in Sources */,
+				A0010000000000000000000B /* VoiceResponseService.swift in Sources */,
+				A0010000000000000000000D /* AuraRuntime.swift in Sources */,
+				A0010000000000000000000C /* AuraRuntimeError.swift in Sources */,
+				A0010000000000000000000F /* AuraBackdrop.swift in Sources */,
+				A00100000000000000000010 /* AuraPresenceCore.swift in Sources */,
+				A00100000000000000000012 /* AuraResultPanel.swift in Sources */,
+				A00100000000000000000011 /* PerceptionPill.swift in Sources */,
+				A0010000000000000000000E /* AuraMainView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A01000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A01000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A01000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Aura/Support/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.allbluelabs.aura;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		A01000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Aura/Support/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.allbluelabs.aura;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00900000000000000000001 /* Build configuration list for PBXProject "Aura" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A01000000000000000000001 /* Debug */,
+				A01000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00900000000000000000002 /* Build configuration list for PBXNativeTarget "Aura" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A01000000000000000000003 /* Debug */,
+				A01000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00800000000000000000001 /* Project object */;
+}
